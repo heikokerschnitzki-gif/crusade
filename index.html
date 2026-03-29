@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crusade Command</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow">Warhammer 40,000 Crusade Campaign Manager</p>
+        <h1>Crusade Command</h1>
+        <p class="hero__lead">
+          Spieler registrieren, Kampagnen verwalten, Spielresultate erfassen und die naechsten Begegnungen automatisch ausrollen.
+        </p>
+      </div>
+      <div class="hero__panel">
+        <div id="auth-card" class="card"></div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card card--accent">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Status</p>
+            <h2>Aktive Kampagne</h2>
+          </div>
+          <button id="seed-demo" class="button button--ghost" type="button">Demo-Daten laden</button>
+        </div>
+        <div id="campaign-summary"></div>
+      </section>
+
+      <section class="grid">
+        <section class="card">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Roster</p>
+              <h2>Spieler</h2>
+            </div>
+          </div>
+          <div id="players-panel"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Operations</p>
+              <h2>Naechste Spiele</h2>
+            </div>
+          </div>
+          <div id="matchmaking-panel"></div>
+        </section>
+      </section>
+
+      <section class="grid">
+        <section class="card">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Reports</p>
+              <h2>Ergebnis hochladen</h2>
+            </div>
+          </div>
+          <div id="results-panel"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Chronicle</p>
+              <h2>Letzte Spiele</h2>
+            </div>
+          </div>
+          <div id="history-panel"></div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <template id="message-template">
+    <div class="message"></div>
+  </template>
+
+  <script src="./app.js"></script>
+</body>
+</html>
